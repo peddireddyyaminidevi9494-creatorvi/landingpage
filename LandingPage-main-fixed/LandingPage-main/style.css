@@ -1,0 +1,182 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+    background-color: rgb(0, 0, 0);
+    color: azure;
+}
+/*HEADER SECTION*/
+header img{
+    mix-blend-mode:screen;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+#hade{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #555759;
+    padding: 10px;
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+
+}
+.nava a{
+    text-decoration: none;
+    padding: 20px;
+    color: white;
+
+}
+nav a:hover{
+    color: whitesmoke;
+}
+/*HEADER SECTION ends*/
+
+
+/*HERO SECTION starts*/
+
+.container{
+    width: 100%;
+    height: 300px;
+   background-image: url('https://images.pexels.com/photos/1365425/pexels-photo-1365425.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2');
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+.cont1 h1{
+    color: azure;
+}
+
+/*HERO SECTION ENDS*/
+
+/*BOXES STARTS*/
+.urser{
+    margin-top: 20px;
+    text-align: center;
+}
+.box {
+    margin: 20px;
+    text-align: center;
+    padding: 20px;
+    border: 2px solid rgb(247, 245, 245);
+    /* box-shadow: 2px 2px 2px 2px gray; */
+    border-radius: 10px;
+    width: 280px;
+    height: 260px;
+    
+}
+
+.box:hover {
+    box-shadow: rgb(255, 255, 255) 0px 5px 5px, rgb(255, 255, 255) 0px -1px 30px, rgb(255, 255, 255) 0px 4px 6px, rgb(255, 255, 255) 0px 12px 13px, rgb(255, 255, 255) 0px -3px 5px;
+}
+
+.bx-imag {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+#total-bx{
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box .abt-more{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bolder;
+    
+    
+}
+a .abt-more{
+    padding-top: 20px;
+    margin-top: 20px;
+}
+/*BOXES ENDS*/
+
+/*Details Starts*/
+.hed{
+    text-align: center;
+}
+.para3{
+    text-align: center;
+}
+.hed3{
+    margin-top: 40px;
+    padding-left: 40px;
+}
+.para4{
+    padding-left: 60px;
+    padding-right: 40px;
+    text-align: justify;
+}
+ul{
+    padding-left: 90px;
+    padding-top: 10px;
+}
+
+/*Details END*/
+
+
+/*FOOTER STARTS*/
+form{
+    margin-top: 40px;
+}
+
+    
+
+.detals{
+    margin-left: 30px;
+    padding: 20px;
+    display: flex;
+
+   
+}
+
+.detls{
+    text-align: end;
+    padding-right: 20%;
+}
+#btnn{
+   margin-right: 60px;
+}
+.detls input{
+    width: 200px;
+    height: 20px;
+}
+#tear{
+    margin-left: 70px;
+    width: 300px;
+    height: 40px;
+}
+footer{
+    background-image: url('https://i1.wp.com/p4.wallpaperbetter.com/wallpaper/370/608/909/background-earth-continents-world-map-hd-wallpaper-preview.jpg?strip=all');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: aliceblue;
+}
+/*FOOTER ENDS*/
+
+/*RESPONSIVE*/
+@media (max-width: 768px) {
+    .nava a { padding: 8px; font-size: 14px; }
+    .container { height: 220px; text-align: center; padding: 0 16px; }
+    .cont1 h1 { font-size: 1.5rem; }
+    .para4 { padding-left: 20px; padding-right: 20px; }
+    ul { padding-left: 40px; }
+    .hed3 { padding-left: 20px; }
+    .detls { padding-right: 5%; }
+    .detls input, #tear { max-width: 90%; }
+}
